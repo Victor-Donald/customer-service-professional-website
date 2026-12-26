@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+   <meta charset="UTF-8" />
+   <meta name ="viewport" content="width-device-width, initial-scale =1.0" />
+   <title>Victor Donald | Customer Support Specialist</title>
+   <style>
+     :root {
+       --bg: #f14f71b;
+       --surface: #ffffff;
+       --surface-alt" #eef319;
+       --text: #0f172a;
+       --muted: #475569;
+       --border: #dbe3ee;
+       --accent: #1e3a8a;
+       --accent-dark: #1e3a8a;
+       --accent-soft: #e8f0fe;
+       --shadow: 0 10px 30px rgba(15,23,42,0.06);
+       --radui: 14px;
+     }
+     * {
+       box-sizing:border-box;
+       margin: 0;
+       padding: 0;
+       }
+     html {
+       scroll-behavior: smooth;
+     }
+     body {
+       font-family: -apple-system, BlikMacSystemFont, "Segoe UI", Helvetic, Arial and sans-serif
+       background: var(--bg);
+       color: var(--text);
+       line-height: 1.65;
+     }
+     a {
+         color: var(--accent);
+         text-decoration:none;
+     }
+     a:hover{
+       text-decoration: underline;
+     }
+     /*Header*/
+     header {
+       position: sticky;
+       top: 0;
+       z-index: 100;
+       baxkgrund: rgba(255, 255, 255,0.94);
+       backdrop-filter:blur(10px);
+       border-bottom: 1px solid var(--border);
+     }
+     .nac-wrap{
+       max-width: 1140px;
+       margin: 0 auto;
+       padding:0.9rem, 1.25rem;
+       display:flex;
+       flex-wrap: wrap;
+       align-item: center;
+       justify=content: space-between;
+       gap: 1rem;
+     }
+     .brand{
+       font-weight: 800;
+       font-size: 1.08rem;
+       color: var(--teext);
+       letter-spacing: -0.01em;
+     }
+     .brand-span{
+       color: var(--accent);
+      }
+     nav{
+       display: flex;
+       flex-wrap: wrap;
+       align-items: center;
+       gap: 1.15rem;
+       font-size:093rem;
+       font-weight: 600;
+     }
+     nav a{
+       color: var(--muted);
+     }
+     nav a:hover, 
+     nav a.active{
+       color: var(--accent);
+       text decoration: none;
+     }
+     /*Container and Sections*/
+     . container{
+       max-width: 1140px;
+       margin: 0 auto;
+       padding: 3.4rem 0;
+     }
+     section{
+       padding: 3.4rem 0;
+     }
+     .section-kicker {
+     font-size: 9.8rem;
+     text-transform: uppercase;
+     letter-spacing: 0.08rem;
+     color: var{--accent};
+     margin-bottom: 0.5rem;
+     }
+     
+     .section-title{
+       font-size:1.8rem;
+       font-weight: 800;
+       letter-spacing: -0.02rem;
+       margin-bottom1.85rem;
+     }
+     .section-subtitle{
+       color: var(--muted);
+       max-width: 740px;
+       margin-bottom: 1.85rem;
+     }
+     /*Hero*/
+     .hero{
+       background: radial-gradient(circle at top right, #2563eb, 0%, #1e3a8a 48%, #0f172a 100%);
+       color: #ffffff;
+       padding: 4.5rem 0 4.2rem;
+     }
+     
+     .hero-grid{
+       display: grid;
+       grid-template-columns: 1.55fr, 1fr;
+       gap: 2rem;
+       align-items: center;
+     }    
+     .hero-badge {
+       display: inline-flex;
+       align-items: center;
+       gap: 0.45rem;
+       background: rgba(255,255,255,0.14);
+       border: 1px solid rgba(255,255,255,0.22);
+       padding:0.32rem 0.8rem;
+       border-radius:999px;
+       font-size: 0.84rem;
+       font-weight:600;
+       margin-bottom: 1rem;
+     }
+     .hero h1{
+       font-size: clamp(2.21rem, 4vw, 3.05rem);
+       line-height: 1.14;
+       letter-spacing: -0.025rem;
+       margin-bottom: 1rem;
+     }
+     .hero p{
+       color: #e2e8f0;
+       font-size: 1.06rem;
+       margin-bottom: 1.7rem;
+       max-width 640px;
+     }
+     .hero-action{
+       display:flex;
+       flex-wrap: wrap;
+       gap: 0.85rem;
+     }
+     .btn{
+      disply: inline-flex;
+      align-items: center;
+       paddig: 0.78rem, 1.35rem;
+       justify-content: center;
+       padding: 0.78rem 1.35rem;
+       border-radius: 10px;
+       font-weight: 700;
+       font-size: 0.94rem;
+       border: 1px solid transparent;
+       cursor: pointer;
+       transition: transform 0.15s ease, background 0.15s ease;
+     }
+     .btn-primary {
+       background: #ffffff;
+       color: var(--accent-dark);
+     }
+     .btn-primary:hover{
+       baxkground: #f1f519;
+       text-decoration: none;
+       transform: translate Y(-1px);
+     }
+     .btn-ghost{
+       background: rgba(255.255.255., 0.12);
+       color: #ffffff;
+       border-color: rgba(255,255,255, 0.32);
+     }
+     .btn-ghost:hover{
+       background: rgba(255,255,255, 0.2);
+       text-decoration: none;
+     }
+     .hero-card{
+       background: rgba(15,23,42,0.56);
+       border: 1px solid rgba(255,255,255, 0.18);
+       norder radius: var(--radius);
+       padding: 1.5rem;
+       background filter: blur(8px);
+     }
+     .hero-card h2{
+       font-size: 1rem;
+       text-transform: uppercase;
+       letter-spacing 0.06rem;
+       color:#93c5fd;
+       margin-bottom:0.9rem;
+     }
+     .hero-card ul{
+       list-style: none;
+       displsy: grid;
+       font-size: 0.94rem;
+       color:#f1f5f9;
+     }
+     /*Metrics*/
+     .metrics{
+       display:grid;
+       grid-template-columns: repeat(oauto-fit, minmax(215px,11fr));
+       gap: 1.1rem;
+       margin-top:-2.2rem;
+       position: relative;
+       z-index:10;
+     }
+   .metric{
+       background: var(--surface);
+       border: 1px solid var(--border);
+       border-radius: var(--radius);
+       padding: 1.35rem;
+       box-shadow: var(--shadow);
+     }
+     .metric strong{
+       display: block;
+       font-size: 1.95rem;
+       font-weight:800;
+       color: var(--accent);
+       line-height: 1.1;
+       margin-bottom:0.3rem;
+     }
+     .metric span{
+       font-size:0.9rem;
+     color: var(--muted);
+     }
+     /*Filter Bar*/
+     .filter-bar{
+       display: flex;
+       flex-wrap:wrap;
+       gap: 0.55rem;
+       margin-bottom: 1.5rem;
+     }
+     .filter-btn{
+       background: var(--surfave);
+       border: 1px solid var(--muted);
+       padding: 0.5rem 0.95rem;
+       botder-radius: 999px;
+       font-size:0.88rem;
+       font-weight:700;
+       cursor:pointer;
+     }
+     .filter-btn.active.
+     .filter-bt:hover{
+       background: var(--accent);
+       border-color: var(--accent);
+       color:#ffffff;
+     }
+     /*Cards*/
+     .grid-3{
+       display: grid;
+       grid-emplate-columns: repeat(auto-fit, minmax(300px, 1fr));
+       gap: 1.3rem;
+     }
+     .card{
+       background: var(--surface);
+       border: 1px solid var(--border);
+       bprder-radius: var(--shadow);
+       display: flex;
+       flex-direction: column;
+       gap: 0.8rem;
+     }
+     .card(hidden) {
+       display: none;
+     }
+     .tag{
+       align-self: flex-start;
+       background: var(--accent-soft);
+       color: var(--accent-dark);
+       font-size:0.76rem;
+       text-transform:uppercase;
+       letter-pacing:0.05rem;
+       padding: 0.25rem 0.65rem;
+       border-radius:999px;
+     }
+     .card h3{
+       font-size: 1.16rem;
+       line-height: 1.3;
+     }
+     .card p{
+       font-size:0.95rem;
+       color:var(--muted);
+     }
+     /*Standards Table*/
+     .table-wrap{
+       background: var(--surface);
+       vorder: 1px solid var(--border);
+       border-radius: var(--radius);
+       overflow-x: auto;
+       box-sadow: var(--shadow);
+     }
+     table{
+       width: 100%;
+       border-collapse: collapse;
+       font-size: 0.94rem;
+     }
+     th.td {
+       text-align: left;
+       padding: 1 rem 1.15rem;
+       border-bottom: 1px solid var(--border);
+       vertical-align:top;
+     }
+     th{
+       background: var(--surface-alt);
+       font-weight: 700;
+       color: var(--text);
+     }
+     tr:last-chil td{
+       border-bottom: none;
+     }
+     /*Skills*/
+     .skill-list{
+       list-style: none;
+       display: flex;
+       flex-wrap: wrap;
+       gap: 0.5rem;
+       margin-top: 0.35rem;
+     }
+     .skill-list li {
+       background: var(--surface-alt);
+       border: 1px solid var(--border);
+       padding: 0.35rem 0.72rem;
+       border-radius: 7px;
+       font-size: 0.87rem;
+       font-weight 500;
+     }
+     /*Resume*/
+     .resume-box {
+       background: var(--surface);
+       border: 1px solid var(--border);
+       padding: 2.1rem;
+       box-shadow: var(--shadow);
+     }
+     .resume-top {
+       display: flex;
+       flex-wrap: wrap;
+       justify-content: space-between;
+       align-items: center;
+       gap: 1rem;
+       border-bottom: 2px solid var(--border);
+       padding-bottom:1.2rem;
+       margin-bottom:1.5rem;
+     }
+     .resume-actions {
+       display: flex;
+       flex-wrap: wrap;
+       gap: 0.6rem;
+     }
+     .btn-sm {
+       padding: 0.55rem 0.95rem;
+       font-size: 0.86rem;
+       border-radius: 8px;
+       border: 1px solid var(--border);
+       background: var(--surface-alt);
+       color: var(--text);
+       font-weight: 700;
+       curor:pointer;
+     }
+     .btn-sm:hover {
+       border-color: var(-accent);
+       color: var(--acccent);
+     }
+     .resume-heading{
+       font-size: 1.02rem;
+       text-transform: uppercase;
+       color: var(--accent-dark);
+       border-bottom: 1px solid var(--border);
+       padding-bottom: 0.35rem;
+       margin: 1.65rem 0 1rem
+     }
+     .role {
+       margin-bottom: 1.45rem;
+     }
+     .role-head {
+       display: flex;
+       flex-wrap: wrap;
+       justify-content: space-between;
+       gap: 0.4rem;
+       margin-bottom: 0.35rem;
+     }
+     .role-head strong {
+      font-size: 1.03rem; 
+     }
+     .role-head span {
+       font-size: 0.9rem;
+       color: var(--muted);
+       font-weight: 600;
+     }
+     .role ul{
+       padding-left: 1.2rem;
+       color: var(--muted);
+       font-size: 0.95rem
+     }
+     .role li {
+       margin-bottom: 0.3rem;
+     }
+     /*Footer*/
+     footer {
+      background: #0f172a; 
+      color: #chd5e1;
+       padding: 2.4rem 0;
+       font-size: 0.92rem;
+     }
+     .footer-wrap {
+       display: flex;
+       flex-wrap: wrap;
+       justify-content:space-between;
+       gap: 1.25rem;
+     }
+     .footer-links {
+       display: flex;
+       flex-wrap: wrap;
+       gap: 1.2rem;
+     }
+     ,footer-links a {
+       color: #93c5fd;
+     }
+     @media(max-width: 860px) {
+       .hero-grid {
+         grid-template-columns: 1fr;
+       }
+     }
+     @media print {
+       header, .hero, .metrics, #case-studies, #standards, #skills, footer, .no-print
+       display: none !important;
+     }
+     body.resumme-box {
+     background: #ffffff;
+       box-shadow: none;
+       border: none;
+       padding: 0;
+     }
+     </style>
+ </head>
+ <body>
+   <header>
+     <div class="nav-wrap"><a class="brand" href="#top"> Victor <span>Donald</span> </a>
+       <nav aria-label="Primary Navigation">
+         <a href="#case-studies">Case Studies</a>
+         <a href="#standards"> Service Standards</a>
+         <a href="#skills">Skills</a>
+         <a href="#resume">Resume</a>
+         <a href="https://victor-donald.github.io/Victor-Donald-Professional-Website/#resume
+           target="_blank" rel+"noopener">Main Hub</a>
+                <a href="https://victor-donald.github.io/IT-Portfolio/" target="_blank" rel="noopener">IT Portfolio</a>
+        <a href="https://victor-donald.github.io/IT-Home-Labs/" target="_blank" rel="noopener">Home Labs</a>
+       </nav>
+     </div>
+       </header>
+   <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badge">Washington, DC 20011  • Remote &amp; On-Site Customer Support</div>
+        <h1>Clear, Accurate Customer Support a Scale</h1>
+        <p>
+          Customer Support Specailist experienced in remote open-enrollment guidance, high-volume member and public inquirires, structured recordkeeping and calm issues escalatiion.
+        </p>
+        <div class="hero-action">
+          <a href= "#case-studies" class="btn btn-primary>Explore Csase Studies</a>
+          <a href= "#resume" class="btn btn-ghost">View Resume</a>
+          <button type="button" class="btn btn-ghost" id=" copyEmailBtn">Copy Email</button>
+        </div>
+      </div>
+      <aside class="hero-card aria-label="Service Snapshot">
+       <h2>Support Snapshot</h2>
+       <ul>
+         <li><strong>Cannels:</strong> Phone, email, live inquiry response, and expo/in-person desks</li>
+         <li><strong>Accuracy Focus:</strong> 100% enrollment information &amp; processing accuracy</li>
+         <li><strong>Data Integrity:</strong> over 60-100 member/survey updates in Excel</li>
+         <li><strong>Education:</strong> MBA(GPA 3.69), BS Network &amps;Comm. Mgmt,Cybersecurity Cert(exp. February2027) </li>
+       </ul> 
+      </aside>
+    </div>
+   </section>
+   <div class="container">
+    <div class="metrics">
+      <div class="metric">
+        <strong>100+</strong>
+        <span>Consumers guided through benefits open enrollment</span>
+      </div>
+      <div class="metric">
+        <strong>100%</strong>
+        <span>Accuracy in enrollment info &amp; processing</span>
+      </div>
+      <div class="metric">
+        <strong>60–100</strong>
+        <span>Member contact records updated daily</span>
+      </div>
+      <div class="metric">
+        <strong>50–70</strong>
+        <span>Customers supported daily in recreation ops</span>
+      </div>
+    </div>
+   </div>
+     <section id="case-studies">
+    <div class="container">
+      <div class="section-kicker">Evidence-Based Work</div>
+      <h2 class="section-title">Anonymized Case Studies</h2>
+      <p class="section-subtitle">
+        Sanitized examples illustrating remote support, public outreach, and database recordkeeping without exposing personal or proprietary data.
+      </p>
+
+      <div class="filter-bar" role="group" aria-label="Filter case studies">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="remote">Remote Support</button>
+        <button type="button" class="filter-btn" data-filter="event">Event &amp; Desk</button>
+        <button type="button" class="filter-btn" data-filter="records">Records &amp; Data</button>
+      </div>
+
+      <div class="grid-3">
+        <article class="card" data-category="remote">
+          <span class="tag">Remote Benefits Support</span>
+          <h3>High-Volume Open Enrollment Guidance</h3>
+          <p><strong>Situation:</strong> Consumers needed timely, accurate explanations of plan options, eligibility rules, and enrollment steps under deadline pressure.</p>
+          <p><strong>Action:</strong> Supported 10+ consumers daily via phone and email, translated policy terms into plain language, logged interactions cleanly, and escalated edge cases.</p>
+          <p><strong>Outcome:</strong> Guided 100+ consumers through enrollment with 100% accuracy in information provided and processing.</p>
+        </article>
+
+        <article class="card" data-category="event">
+          <span class="tag">Event &amp; Desk Operations</span>
+          <h3>Expo Outreach &amp; Resource Navigation</h3>
+          <p><strong>Situation:</strong> Members and visitors at a busy expo needed fast, reliable answers about programs and resources without delays.</p>
+          <p><strong>Action:</strong> Assisted 50+ attendees directly with clear instructions, distributed informational materials, and maintained consistent service standards.</p>
+          <p><strong>Outcome:</strong> Delivered accurate guidance, a positive attendee experience, and stronger program awareness.</p>
+        </article>
+
+        <article class="card" data-category="records">
+          <span class="tag">Records &amp; Data Integrity</span>
+          <h3>Member Survey &amp; Database Accuracy</h3>
+          <p><strong>Situation:</strong> Multi-year survey initiatives required reliable daily updates to member records and structured reporting files.</p>
+          <p><strong>Action:</strong> Updated 60–100 records daily in Microsoft Excel, organized 2020–2022 NCLEX HBCU survey data, and answered member requests promptly.</p>
+          <p><strong>Outcome:</strong> Preserved complete, audit-ready electronic records and improved coordination across internal teams.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="standards">
+    <div class="container">
+      <div class="section-kicker">Operating Model</div>
+      <h2 class="section-title">Service Standards &amp; Escalation</h2>
+      <p class="section-subtitle">How interactions are structured from first contact through documentation and handoff.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Stage</th>
+              <th>Customer Standard</th>
+              <th>Operational Practice</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Intake &amp; Triage</strong></td>
+              <td>Acknowledge clearly, verify intent, and set expectations upfront.</td>
+              <td>Separate routine questions from eligibility or technical blockers before quoting timelines.</td>
+            </tr>
+            <tr>
+              <td><strong>Resolution</strong></td>
+              <td>Explain policies and next steps in plain, jargon-free language.</td>
+              <td>Confirm understanding at each step and verify data fields before closing the interaction.</td>
+            </tr>
+            <tr>
+              <td><strong>Escalation</strong></td>
+              <td>Warm handoffs with zero repetition required from the customer.</td>
+              <td>Capture concise context, prior checks, and urgency notes for internal specialists.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <div class="section-kicker">Capabilities</div>
+      <h2 class="section-title">Core Skills</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Customer Service &amp; Communication</h3>
+          <ul class="skill-list">
+            <li>Phone &amp; Email Support</li>
+            <li>Issue Resolution</li>
+            <li>High-Volume Service</li>
+            <li>Follow-Up Communication</li>
+            <li>Customer Relationship Mgmt</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Documentation &amp; Accuracy</h3>
+          <ul class="skill-list">
+            <li>Interaction Logging</li>
+            <li>Data Entry</li>
+            <li>Database Management</li>
+            <li>Issue Escalation</li>
+            <li>Program Coordination</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Workplace Platforms</h3>
+          <ul class="skill-list">
+            <li>Microsoft Word</li>
+            <li>Microsoft Excel</li>
+            <li>Microsoft Outlook</li>
+            <li>Amazon WorkSpaces</li>
+            <li>CRM Platforms (familiarity)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume">
+    <div class="container">
+      <div class="resume-box">
+        <div class="resume-top">
+          <div>
+            <div class="section-kicker">Curriculum Vitae</div>
+            <h2 class="section-title" style="margin-bottom:0.2rem;">Victor Donald</h2>
+            <p style="color:var(--muted); font-size:0.94rem;">
+              Customer Support Specialist • Washington, DC 20011 • (202) 760-7904 • Victor.Donald1@outlook.com
+            </p>
+          </div>
+          <div class="resume-actions no-print">
+            <button type="button" class="btn-sm" onclick="window.print()">Print / Save PDF</button>
+            <a class="btn-sm" href="mailto:Victor.Donald1@outlook.com">Email Directly</a>
+          </div>
+        </div>
+
+        <p style="color:var(--muted); font-size:0.96rem;">
+          Customer Support Specialist with extensive experience providing customer service, responding to inquiries, resolving issues, and supporting customers in fast-paced environments. Skilled in handling high-volume interactions, explaining information clearly, maintaining accurate records, and escalating complex issues when necessary.
+        </p>
+
+        <h3 class="resume-heading">Professional Experience</h3>
+
+        <div class="role">
+          <div class="role-head">
+            <strong>Customer Service Representative — Winston Benefits (via Robert Half)</strong>
+            <span>Remote | Oct 2025 – Nov 2025</span>
+          </div>
+          <ul>
+            <li>Provided customer support to 10+ consumers daily during open enrollment by answering benefit-related questions and resolving enrollment concerns.</li>
+            <li>Guided more than 100 consumers through the benefits enrollment process, explaining plan options, eligibility requirements, and procedures.</li>
+            <li>Handled daily calls and enrollment inquiries while maintaining 100% accuracy in information provided and processing.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <strong>Education &amp; Program Administrator — Association of the United States Army (AUSA) (via Robert Half)</strong>
+            <span>Washington, DC | Oct 2025</span>
+          </div>
+          <ul>
+            <li>Promoted organizational programs, products, and services to 50+ members and members of the public in a high-volume expo environment.</li>
+            <li>Responded to inquiries with clear instructions, accurate information, and resource navigation support.</li>
+            <li>Distributed informational materials and maintained a positive, accurate attendee experience.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <strong>Health Information Technician — Precision Wellness</strong>
+            <span>Washington, DC | Sep 2023 – Apr 2024</span>
+          </div>
+          <ul>
+            <li>Supported implementation of a workplace technology system using Amazon WorkSpaces for hybrid operations.</li>
+            <li>Developed and organized a health information database and website platform containing 100+ records.</li>
+            <li>Provided technical support for biometric integration and database functionality within a mobile application.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <strong>Administrative Assistant / Administrator Coordinator / Program Specialist — National League for Nursing (via Robert Half)</strong>
+            <span>Washington, DC | Jan 2021 – Feb 2023</span>
+          </div>
+          <ul>
+            <li>Managed and updated member contact databases, maintaining 60–100 records daily during survey processing.</li>
+            <li>Processed and organized survey information for 2020–2022 NCLEX HBCU initiatives.</li>
+            <li>Responded to member support requests, maintained electronic records, and assisted with reporting projects.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <strong>Customer Service Representative — George Washington University</strong>
+            <span>Washington, DC | Jul 2005 – Mar 2020</span>
+          </div>
+          <ul>
+            <li>Delivered service to approximately 50–70 customers daily in a recreational environment, supporting equipment and inquiry workflows.</li>
+            <li>Resolved routine service concerns while promoting programs, events, and initiatives.</li>
+            <li>Managed daily sports facility reservations and scheduling records.</li>
+          </ul>
+        </div>
+
+        <h3 class="resume-heading">Education</h3>
+        <div class="role">
+          <p><strong>Keller Graduate School of Management</strong> — Graduate Certificate in Cybersecurity &amp; Information Assurance (Expected Feb 2027)</p>
+          <p><strong>Keller Graduate School of Management</strong> — MBA (Jun 2024, GPA: 3.69)</p>
+          <p><strong>DeVry University</strong> — BS in Network and Communications Management (Dec 2012, GPA: 3.0)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-wrap">
+      <div>© 2026 Victor Donald • Customer Support Specialist Portfolio</div>
+      <div class="footer-links">
+        <a href="https://victor-donald.github.io/Victor-Donald-Professional-Website/#resume" target="_blank" rel="noopener">Main Hub</a>
+        <a href="https://victor-donald.github.io/IT-Portfolio/" target="_blank" rel="noopener">IT Portfolio</a>
+        <a href="https://victor-donald.github.io/IT-Home-Labs/" target="_blank" rel="noopener">Home Labs</a>
+        <a href="mailto:Victor.Donald1@outlook.com">Victor.Donald1@outlook.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const cards = document.querySelectorAll("#case-studies .card");
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const filter = btn.dataset.filter;
+        filterButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        cards.forEach((card) => {
+          const match = filter === "all" || card.dataset.category === filter;
+          card.hidden = !match;
+        });
+      });
+    });
+
+    const copyBtn = document.getElementById("copyEmailBtn");
+    if (copyBtn && navigator.clipboard) {
+      copyBtn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText("Victor.Donald1@outlook.com");
+          const original = copyBtn.textContent;
+          copyBtn.textContent = "Email Copied";
+          setTimeout(() => { copyBtn.textContent = original; }, 1800);
+        } catch {
+          window.location.href = "mailto:Victor.Donald1@outlook.com";
+        }
+      });
+    }
+      </script>
+   </body>
+</html>
